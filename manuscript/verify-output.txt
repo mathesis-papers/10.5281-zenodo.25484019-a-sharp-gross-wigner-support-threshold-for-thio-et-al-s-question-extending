@@ -1,0 +1,8 @@
+Gross-Wigner coordinates (rows a, columns b):
+0 1/8 1/8
+1/8 1/8 1/8
+1/8 1/8 1/8
+Trace: 1; purity: 3/8; support: 8.
+Uniform on the support; H(Q) = ln(8) = ln(3/(3/8)).
+Support sizes:         1  2  3  4  5  6  7  8  9
+Feasible qutrit sets:  0  0 12  0 54 84 36  9  1

@@ -1,0 +1,23 @@
+{
+  "id": "thio-2026-saturation-support-multiples",
+  "revision": 3,
+  "problem_ids": [
+    "thio-2026-saturation-support-multiples"
+  ],
+  "topic": "Gross–Wigner support sizes at fixed-purity Shannon equality",
+  "title": "A sharp Gross–Wigner support threshold for Thio et al.’s question. Extending Prakash and Gupta’s noisy Strange example",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "The noisy Strange qutrit of Prakash and Gupta (2019, Eq. (21) at ν=0 and the text after Eq. (22)) answers the question of Thio, De Bièvre, Barnes and Arvidsson-Shukur (arXiv:2611.04009v1, p. 6, Appendix A after Eq. (A13)) in the negative within the Gross–Wigner class. At fixed-purity Shannon equality the support size need not be a multiple of the dimension. We prove a sharp threshold by bounding the sum of the omitted phase-point operators. In odd dimension d > 1, every set of at least d² − d points supports a uniform Wigner law, and some sets of size d² − d − 1 do not. For a qutrit, exact enumeration gives the support sizes 3, 5, 6, 7, 8, 9.",
+  "summary": "Extending the noisy Strange example of Prakash and Gupta, the note proves that every prescribed set of D points in the Gross–Wigner frame of a finite abelian group of odd order d > 1 supports a uniform law exactly when D ≥ d² − d, for 1 ≤ D ≤ d². Exact enumeration gives all qutrit sizes. The linked Lean declaration refutes universal divisibility using the eight-point qutrit.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/b004f338e0135068e9be077ee3abb86442fc248c/D5/S3/Quantum/Magic/ThioSaturationRefutation.lean"
+}

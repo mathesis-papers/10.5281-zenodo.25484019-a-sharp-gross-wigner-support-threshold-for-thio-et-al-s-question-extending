@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "A sharp Gross–Wigner support threshold for Thio et al.’s question. Extending Prakash and Gupta’s noisy Strange example"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-21"
+version: "3"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/thio-2026-saturation-support-multiples?version=3"
+license: "CC-BY-4.0"

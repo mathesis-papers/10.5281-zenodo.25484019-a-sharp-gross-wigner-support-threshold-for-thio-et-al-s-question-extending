@@ -5,13 +5,15 @@
 The noisy Strange qutrit of Prakash and Gupta (2019, Eq. (21) at ν=0 and the text after Eq. (22)) answers the question of Thio, De Bièvre, Barnes and Arvidsson-Shukur (arXiv:2611.04009v1, p. 6, Appendix A after Eq. (A13)) in the negative within the Gross–Wigner class. At fixed-purity Shannon equality the support size need not be a multiple of the dimension. We prove a sharp threshold by bounding the sum of the omitted phase-point operators. In odd dimension d > 1, every set of at least d² − d points supports a uniform Wigner law, and some sets of size d² − d − 1 do not. For a qutrit, exact enumeration gives the support sizes 3, 5, 6, 7, 8, 9.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25484020](https://doi.org/10.5281/zenodo.25484020)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25484019](https://doi.org/10.5281/zenodo.25484019)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [thio-2026-saturation-support-multiples](https://mathesis-omega-research.apps.chrono-ai.fun/papers/thio-2026-saturation-support-multiples?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A sharp Gross–Wigner support threshold for Thio et al.’s question. Extending Prakash and Gupta’s noisy Strange example. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/thio-2026-saturation-support-multiples?version=3
+Haobo Ma, Wenlin Zhang (2026). A sharp Gross–Wigner support threshold for Thio et al.’s question. Extending Prakash and Gupta’s noisy Strange example. Mathesis, version 3. https://doi.org/10.5281/zenodo.25484020
 
 ## Statement progress
 
